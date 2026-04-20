@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - 
+  - Enemy
+  - Player
+  - Attack
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: 1Sky
+    uniqueID: 2810021893
+    locked: 0
+  - name: 2Cave
+    uniqueID: 3095347799
+    locked: 0
+  - name: 3Fx
+    uniqueID: 2973995551
+    locked: 0
+  - name: 4Cave
+    uniqueID: 4119088777
+    locked: 0
+  - name: 5Cave
+    uniqueID: 1110390469
+    locked: 0
+  - name: 6Fx
+    uniqueID: 3065573961
+    locked: 0
+  - name: 7Cave
+    uniqueID: 4092910847
+    locked: 0
+  - name: 8Fx
+    uniqueID: 4115643837
+    locked: 0
+  - name: 9Cave
+    uniqueID: 1664678119
+    locked: 0
+  - name: Player
+    uniqueID: 1780724301
+    locked: 0
+  m_RenderingLayers:
+  - Default
